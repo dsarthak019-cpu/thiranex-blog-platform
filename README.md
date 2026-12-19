@@ -110,5 +110,10 @@ Core development and local functionality testing completed.
 
 ## Developed With
 
+
+Create config/db.php using config/db.example.php.
+Update the database credentials according to your local MySQL setup.
+Import the database tables before running the project.
+
 **Thiranex Blog Platform**  
 PHP | MySQL | HTML | CSS | JavaScript
